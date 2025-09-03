@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Help &amp; FAQ – Bee&nbsp;Sam</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+    <link rel="manifest" href="assets/manifest.json" />
+    <meta name="theme-color" content="#F5DD71" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav-container">
+        <a href="index.html" class="logo" aria-label="Bee Sam home">
+          <img src="assets/images/bee_sam_logo.jpg" alt="Bee Sam logo" />
+        </a>
+        <nav class="main-nav" id="mainNav">
+          <button
+            class="nav-toggle"
+            id="navToggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+          <ul id="navMenu" class="nav-menu">
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="outfits.html">Outfits&nbsp;&amp;&nbsp;Sets</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="help.html" aria-current="page">Help</a></li>
+            <li>
+              <a href="cart.html" class="cart-link"
+                >Cart (<span id="cartCount">0</span>)</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="section help-section">
+        <div class="container">
+          <h1>Help &amp; FAQ</h1>
+          <h2>Shipping</h2>
+          <p>
+            We ship from London, United Kingdom. Orders are dispatched within
+            2–3 working days. Standard UK shipping is £3.50 and free on orders
+            over £50. International shipping is calculated at checkout and may
+            vary depending on location.
+          </p>
+          <h2>Returns</h2>
+          <p>
+            We want you to love your purchase. If you're not completely
+            satisfied you can return items within 30 days of receipt for a
+            refund. Items must be in the same condition you received them.
+            Simply email us and we'll send return instructions.
+          </p>
+          <h2>Size &amp; Fit</h2>
+          <p>
+            Sizing can vary across eras and brands. For each product we list an
+            approximate age range and measurements where available. If you're
+            unsure about sizing please contact us and we can provide exact
+            garment measurements. See our <a href="shop.html#sizeGuide">size guide</a> for more tips on finding the right fit.
+          </p>
+          <h2 id="contact">Contact us</h2>
+          <p>
+            Have a question or need help? Get in touch using the form below and
+            we'll respond as soon as we can.
+          </p>
+          <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you for your message! This demo does not send emails.');">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container footer-container">
+        <p>
+          &copy;
+          <span id="currentYear"></span>
+          Bee&nbsp;Sam. All rights reserved.
+        </p>
+        <p>
+          <a href="help.html">Shipping &amp; returns</a> |
+          <a href="help.html#contact">Contact us</a>
+        </p>
+      </div>
+    </footer>
+    <script src="assets/scripts.js" defer></script>
+  </body>
+</html>

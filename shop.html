@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop – Bee&nbsp;Sam</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+    <link rel="manifest" href="assets/manifest.json" />
+    <meta name="theme-color" content="#F5DD71" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav-container">
+        <a href="index.html" class="logo" aria-label="Bee Sam home">
+          <img src="assets/images/bee_sam_logo.jpg" alt="Bee Sam logo" />
+        </a>
+        <nav class="main-nav" id="mainNav">
+          <button
+            class="nav-toggle"
+            id="navToggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+          <ul id="navMenu" class="nav-menu">
+            <li><a href="shop.html" aria-current="page">Shop</a></li>
+            <li><a href="outfits.html">Outfits&nbsp;&amp;&nbsp;Sets</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li>
+              <a href="cart.html" class="cart-link"
+                >Cart (<span id="cartCount">0</span>)</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="shop-section section">
+        <div class="container shop-container">
+          <!-- Filters sidebar -->
+          <aside class="filters" id="filters">
+            <button class="filter-toggle" id="filterToggle" aria-expanded="false">
+              Filters
+            </button>
+            <form id="filterForm">
+              <!-- Age/Size filter -->
+              <fieldset class="filter-group">
+                <legend>Age/Size</legend>
+                <label><input type="checkbox" name="ageGroup" value="0-6m" />0–6&nbsp;m</label>
+                <label><input type="checkbox" name="ageGroup" value="6-12m" />6–12&nbsp;m</label>
+                <label><input type="checkbox" name="ageGroup" value="12-18m" />12–18&nbsp;m</label>
+                <label><input type="checkbox" name="ageGroup" value="18-24m" />18–24&nbsp;m</label>
+                <label><input type="checkbox" name="ageGroup" value="2-3y" />2–3&nbsp;y</label>
+                <label><input type="checkbox" name="ageGroup" value="3-4y" />3–4&nbsp;y</label>
+                <label><input type="checkbox" name="ageGroup" value="4-5y" />4–5&nbsp;y</label>
+                <label><input type="checkbox" name="ageGroup" value="5-6y" />5–6&nbsp;y</label>
+                <label><input type="checkbox" name="ageGroup" value="6-7y" />6–7&nbsp;y</label>
+                <label><input type="checkbox" name="ageGroup" value="7-8y" />7–8&nbsp;y</label>
+              </fieldset>
+              <!-- Category filter -->
+              <fieldset class="filter-group">
+                <legend>Category</legend>
+                <label><input type="checkbox" name="category" value="Dresses" />Dresses</label>
+                <label><input type="checkbox" name="category" value="Tops &amp; Tees" />Tops &amp; Tees</label>
+                <label><input type="checkbox" name="category" value="Onesies" />Onesies</label>
+                <label><input type="checkbox" name="category" value="Trousers" />Trousers</label>
+                <label><input type="checkbox" name="category" value="Outfits &amp; Sets" />Outfits &amp; Sets</label>
+                <label><input type="checkbox" name="category" value="Coats &amp; Outerwear" />Coats &amp; Outerwear</label>
+                <label><input type="checkbox" name="category" value="Rompers" />Rompers</label>
+              </fieldset>
+              <!-- Condition filter -->
+              <fieldset class="filter-group">
+                <legend>Condition</legend>
+                <label><input type="checkbox" name="condition" value="New with tags" />New with tags</label>
+                <label><input type="checkbox" name="condition" value="Excellent" />Excellent</label>
+                <label><input type="checkbox" name="condition" value="Very Good" />Very Good</label>
+                <label><input type="checkbox" name="condition" value="Good" />Good</label>
+              </fieldset>
+              <!-- Era/Style filter -->
+              <fieldset class="filter-group">
+                <legend>Era/Style</legend>
+                <label><input type="checkbox" name="era" value="80s" />80s</label>
+                <label><input type="checkbox" name="era" value="90s" />90s</label>
+                <label><input type="checkbox" name="era" value="2000s" />00s/2000s</label>
+                <label><input type="checkbox" name="era" value="Y2K" />Y2K</label>
+                <label><input type="checkbox" name="era" value="70s/90s" />70s/90s</label>
+              </fieldset>
+              <!-- Material filter -->
+              <fieldset class="filter-group">
+                <legend>Material</legend>
+                <label><input type="checkbox" name="material" value="Cotton" />Cotton</label>
+                <label><input type="checkbox" name="material" value="Cotton/Denim" />Cotton/Denim</label>
+                <label><input type="checkbox" name="material" value="Linen" />Linen</label>
+                <label><input type="checkbox" name="material" value="Polyester" />Polyester</label>
+              </fieldset>
+              <!-- Colour filter -->
+              <fieldset class="filter-group">
+                <legend>Colour</legend>
+                <label><input type="checkbox" name="color" value="Multicolour" />Multicolour</label>
+                <label><input type="checkbox" name="color" value="Red/Navy" />Red/Navy</label>
+                <label><input type="checkbox" name="color" value="White" />White</label>
+                <label><input type="checkbox" name="color" value="Black" />Black</label>
+                <label><input type="checkbox" name="color" value="Pink/Blue" />Pink/Blue</label>
+                <label><input type="checkbox" name="color" value="Blue/Floral" />Blue/Floral</label>
+                <label><input type="checkbox" name="color" value="Cream" />Cream</label>
+                <label><input type="checkbox" name="color" value="Grey" />Grey</label>
+              </fieldset>
+              <!-- Brand filter -->
+              <fieldset class="filter-group">
+                <legend>Brand</legend>
+                <label><input type="checkbox" name="brand" value="Little Treasures" />Little Treasures</label>
+                <label><input type="checkbox" name="brand" value="Ralph Lauren" />Ralph&nbsp;Lauren</label>
+                <label><input type="checkbox" name="brand" value="Mucky Pup" />Mucky&nbsp;Pup</label>
+                <label><input type="checkbox" name="brand" value="Burberry" />Burberry</label>
+                <label><input type="checkbox" name="brand" value="Retro Chic" />Retro&nbsp;Chic</label>
+                <label><input type="checkbox" name="brand" value="OshKosh" />OshKosh</label>
+                <label><input type="checkbox" name="brand" value="Bobby Bear" />Bobby&nbsp;Bear</label>
+                <label><input type="checkbox" name="brand" value="DKNY" />DKNY</label>
+              </fieldset>
+              <!-- Price filter -->
+              <fieldset class="filter-group">
+                <legend>Price</legend>
+                <label><input type="checkbox" name="priceRange" value="under15" />Under&nbsp;£15</label>
+                <label><input type="checkbox" name="priceRange" value="15-20" />£15–£20</label>
+                <label><input type="checkbox" name="priceRange" value="over20" />Over&nbsp;£20</label>
+              </fieldset>
+              <!-- Unisex filter -->
+              <fieldset class="filter-group">
+                <legend>Unisex</legend>
+                <label><input type="checkbox" name="unisex" value="Yes" />Yes</label>
+              </fieldset>
+            </form>
+          </aside>
+          <!-- Product list section -->
+          <section class="product-list" id="productListSection">
+            <div class="list-header">
+              <div class="search-box">
+                <label for="searchInput" class="visually-hidden">Search products</label>
+                <input
+                  type="search"
+                  id="searchInput"
+                  placeholder="Search…"
+                  aria-label="Search products"
+                />
+              </div>
+              <div class="sort-box">
+                <label for="sortSelect" class="visually-hidden">Sort products</label>
+                <select id="sortSelect" aria-label="Sort products">
+                  <option value="newest">Newest</option>
+                  <option value="priceLow">Price: Low to High</option>
+                  <option value="priceHigh">Price: High to Low</option>
+                </select>
+              </div>
+            </div>
+            <div id="productList" class="product-grid" aria-live="polite">
+              <!-- Products inserted by scripts.js -->
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container footer-container">
+        <p>
+          &copy;
+          <span id="currentYear"></span>
+          Bee&nbsp;Sam. All rights reserved.
+        </p>
+        <p>
+          <a href="help.html">Shipping &amp; returns</a> |
+          <a href="help.html#contact">Contact us</a>
+        </p>
+      </div>
+    </footer>
+    <script src="assets/scripts.js" defer></script>
+  </body>
+</html>

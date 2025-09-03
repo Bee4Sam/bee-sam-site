@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Account – Bee&nbsp;Sam</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+    <link rel="manifest" href="assets/manifest.json" />
+    <meta name="theme-color" content="#F5DD71" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav-container">
+        <a href="index.html" class="logo" aria-label="Bee Sam home">
+          <img src="assets/images/bee_sam_logo.jpg" alt="Bee Sam logo" />
+        </a>
+        <nav class="main-nav" id="mainNav">
+          <button
+            class="nav-toggle"
+            id="navToggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+          <ul id="navMenu" class="nav-menu">
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="outfits.html">Outfits&nbsp;&amp;&nbsp;Sets</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li>
+              <a href="cart.html" class="cart-link"
+                >Cart (<span id="cartCount">0</span>)</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="section account-section">
+        <div class="container">
+          <h1>My account</h1>
+          <p>
+            This demo does not include authentication. In a live store this
+            section would display your order history, saved addresses and
+            wishlist items.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container footer-container">
+        <p>
+          &copy;
+          <span id="currentYear"></span>
+          Bee&nbsp;Sam. All rights reserved.
+        </p>
+        <p>
+          <a href="help.html">Shipping &amp; returns</a> |
+          <a href="help.html#contact">Contact us</a>
+        </p>
+      </div>
+    </footer>
+    <script src="assets/scripts.js" defer></script>
+  </body>
+</html>
